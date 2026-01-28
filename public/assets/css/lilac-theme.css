@@ -1,0 +1,44 @@
+/* Lilac theme overrides */
+:root{
+  --lilac-50: #FBF8FD;
+  --lilac-100: #F3EAF9;
+  --lilac-200: #E5D1F3;
+  --lilac-400: #C8A2C8; /* main lilac */
+  --lilac-600: #9B6BA3; /* darker */
+  --lilac-800: #6E3A72; /* accent dark */
+  --lilac-900: #4B2450;
+  --muted: #6b6b73;
+}
+
+/* Page container background */
+#Content-Container{
+  background: var(--lilac-50) !important;
+}
+
+/* Brand colors overrides (map existing classes to lilac variants) */
+.bg-ngekos-orange{ background-color: var(--lilac-400) !important; }
+.bg-ngekos-black{ background-color: var(--lilac-800) !important; }
+.text-ngekos-grey{ color: var(--muted) !important; }
+
+/* Button/text helpers */
+.btn-primary{
+  background: linear-gradient(180deg, var(--lilac-400), var(--lilac-600));
+  color: white !important;
+}
+
+.btn-primary:hover{ background: linear-gradient(180deg, var(--lilac-600), var(--lilac-800)); }
+
+/* Accent outlines */
+.border-ngekos{ border-color: rgba(155,107,163,0.12) !important; }
+
+/* Small UI tweaks */
+.header-glass{
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(6px);
+  border-radius: 18px;
+}
+
+/* Make primary rounded buttons stand out */
+.rounded-primary{
+  box-shadow: 0 6px 18px rgba(110,58,114,0.12);
+}
